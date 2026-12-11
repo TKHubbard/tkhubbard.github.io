@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanya K. Hubbard, Emmy-winning producer</title>
+<meta name="description" content="Tanya K. Hubbard is a two-time Emmy-winning producer who builds shows, studios and podcast networks.">
+<meta property="og:title" content="Tanya K. Hubbard, Emmy-winning producer">
+<meta property="og:description" content="I make shows people want to watch.">
+<meta property="og:image" content="ringer_thumbnail_final.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0C;--white:#FFFFFF;--accent:#3BE15A;--sky:#5CC8F2;--violet:#4A2DF0;--card:#161618;--muted:#C9C9CF;--soft:#D4D4D8;--rule:#2A2A2E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--white)}a:hover{color:var(--accent)}
+img{max-width:100%}
+.wrap{max-width:1280px;margin:0 auto;padding-left:32px;padding-right:32px}
+.disp{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:0.005em}
+.tag{display:inline-block;font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:0.02em;transform:skew(-8deg);padding:6px 14px;line-height:1.1;color:var(--ink);background:var(--white)}
+.tag.green{background:var(--accent)}.tag.sky{background:var(--sky)}.tag.dark{background:var(--ink);color:var(--white)}.tag.violet{background:var(--violet);color:var(--white)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:17px;padding:16px 28px;border-radius:999px;transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--accent);color:var(--ink)}
+.btn.line{border:2px solid var(--white);color:var(--white);padding:14px 26px}
+.btn.ink{background:var(--ink);color:var(--white)}
+header{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px}
+header nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-weight:600;font-size:16px}
+header nav a{text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:40px;padding-bottom:72px}
+.hero-copy{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.hero h1{margin:0;font-size:clamp(60px,8vw,104px);line-height:0.98}
+.hl{display:inline-block;background:var(--accent);color:var(--ink);padding:0 14px;transform:skew(-6deg)}
+.hero p{margin:0;font-size:21px;line-height:1.5;color:var(--soft);max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:16px}
+.portrait{flex:1 1 440px;min-width:0;position:relative;aspect-ratio:1/1;max-width:600px;background:#54D5FE;border-radius:20px;overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.portrait .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:600;font-size:16px}
+.portrait .t1{position:absolute;top:28px;left:24px;font-size:24px}
+.portrait .t2{position:absolute;bottom:96px;right:20px;font-size:22px}
+.portrait .t3{position:absolute;bottom:32px;left:24px;font-size:22px}
+.stats{background:var(--white);color:var(--ink)}
+.stats .wrap{padding-top:36px;padding-bottom:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}
+.stat b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:52px;line-height:1}
+.stat span{display:block;font-size:15px;font-weight:500;margin-top:6px}
+.work{padding-top:96px;padding-bottom:48px;display:flex;flex-direction:column;gap:36px}
+.sec-head{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between}
+.sec-head h2{margin:0;font-size:clamp(52px,6vw,72px);line-height:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card .media{position:relative;display:block}
+.card .media img{display:block;width:100%;aspect-ratio:1.93/1;object-fit:cover}
+.card .media .tag{position:absolute;top:14px;left:14px;font-size:17px}
+.card .body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{margin:0;font-size:30px;line-height:1.1}
+.card p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
+.card .watch{margin-top:auto;font-weight:700;font-size:15px}
+.ros{padding-top:64px;padding-bottom:64px;display:flex;flex-direction:column;gap:28px}
+.ros-head{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.ros-head h2{margin:0;font-size:clamp(42px,5vw,56px);line-height:1}
+.ros-head .tag{font-size:16px}
+.rows{border-top:2px solid var(--rule)}
+.row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:20px 0;border-bottom:2px solid var(--rule)}
+.row .yr{font-family:'JetBrains Mono',monospace;font-size:16px;color:var(--accent);width:72px}
+.row .nm{font-size:26px;flex:1 1 360px}
+.row .wh{font-size:15px;color:var(--muted);flex:1 1 240px}
+.row .tag{font-size:14px}
+.about{padding-top:64px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.about .photo{flex:1 1 380px;min-width:0;position:relative;aspect-ratio:4/5;max-width:480px;background:var(--violet);border-radius:20px;overflow:hidden}
+.about .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about .photo .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:600;font-size:16px}
+.about .photo .tag{position:absolute;bottom:24px;left:20px;font-size:20px}
+.about .copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.about .copy .tag{align-self:flex-start;font-size:16px}
+.about h2{margin:0;font-size:clamp(48px,5vw,64px);line-height:1}
+.about p{margin:0;font-size:19px;line-height:1.6;color:var(--soft)}
+.contact{background:var(--accent);color:var(--ink)}
+.contact .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.contact h2{margin:0;font-size:clamp(52px,6.5vw,88px);line-height:0.98;flex:1 1 560px}
+.contact .links{display:flex;flex-direction:column;gap:14px}
+.contact .links a{color:var(--ink);text-align:center}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:#A1A1AA;font-size:14px;padding-top:32px;padding-bottom:32px}
+@media (max-width:640px){.wrap{padding-left:20px;padding-right:20px}.hero{gap:32px}.portrait .t1{font-size:18px}.portrait .t2,.portrait .t3{font-size:16px}.row .nm{flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+<a href="#top" class="disp" style="font-size:30px;text-decoration:none">Tanya K. Hubbard</a>
+<nav aria-label="Main">
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<span class="tag green" style="font-size:15px">Open to new roles</span>
+</nav>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+<div class="hero-copy">
+<span class="tag" style="font-size:18px;align-self:flex-start">Producer, host, editor</span>
+<h1 class="disp">I make shows people want to <span class="hl">watch.</span></h1>
+<p>I'm Tanya K. Hubbard, a two-time Emmy-winning producer. For 17 years I've built shows, studios and podcast networks at The Ringer, FOX Sports, CBS Sports and Octus.</p>
+<div class="btns">
+<a class="btn fill" href="#work">See the work</a>
+<a class="btn line" href="#contact">Get in touch</a>
+</div>
+</div>
+<div class="portrait">
+<div role="img" aria-label="Tanya K. Hubbard" style="position:absolute;inset:0;background:url(Cyan_Leadership_Team_Portrait.png) 50.4% 0 / 270% auto no-repeat"></div>
+<span class="tag t1">Two-time Emmy winner</span>
+<span class="tag dark t2">Rundowns. Sets. Final cut.</span>
+<span class="tag green t3">On camera too</span>
+</div>
+</section>
+
+<section class="stats" aria-label="By the numbers">
+<div class="wrap">
+<div class="stat"><b>2</b><span>Emmys, NBA Desktop and TNT</span></div>
+<div class="stat"><b>306%</b><span>Over podcast listener targets</span></div>
+<div class="stat"><b>50K+</b><span>LinkedIn followers, rebuilt channel</span></div>
+<div class="stat"><b>2M+</b><span>X followers grown at CBS Sports</span></div>
+<div class="stat"><b>20M</b><span>Video views on work I produced</span></div>
+<div class="stat"><b>2</b><span>Studios built on two continents</span></div>
+</div>
+</section>
+
+<section id="work" class="wrap work">
+<div class="sec-head">
+<h2 class="disp">The work</h2>
+</div>
+<div class="cards">
+<article class="card">
+<a class="media" href="https://www.youtube.com/watch?v=YzsYprhFKnc" target="_blank" rel="noopener"><img src="ringer_thumbnail_final.png" alt="NBA Desktop thumbnail with Tanya featured on the show"><span class="tag green">Emmy winner</span></a>
+<div class="body">
+<h3 class="disp">NBA Desktop, The Ringer</h3>
+<p>I found and built the clips that drove every show, created every set, and stepped on camera for Quick Spice.</p>
+<a class="watch" href="https://www.youtube.com/watch?v=YzsYprhFKnc" target="_blank" rel="noopener">Watch on YouTube</a>
+</div>
+</article>
+<article class="card">
+<a class="media" href="https://www.youtube.com/watch?v=Bim-qNLpxyI" target="_blank" rel="noopener"><img src="Cyan_Leadership_Team_Portrait.png" alt="The Octus Download thumbnail with Judge Kaplan"><span class="tag">Producer</span></a>
+<div class="body">
+<h3 class="disp">Judge Kaplan on The Octus Download</h3>
+<p>I booked the judge, built the rundown with the hosts, then edited the episode and ran all of the distribution myself.</p>
+<a class="watch" href="https://www.youtube.com/watch?v=Bim-qNLpxyI" target="_blank" rel="noopener">Watch on YouTube</a>
+</div>
+</article>
+<article class="card">
+<a class="media" href="https://www.youtube.com/watch?v=y2zBAwPL8jg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/y2zBAwPL8jg/maxresdefault.jpg" alt="People You Should Know episode art with Steve Vigliotti"><span class="tag sky">Edit, mix and score</span></a>
+<div class="body">
+<h3 class="disp">Steve Vigliotti, 25 years after 9/11</h3>
+<p>People You Should Know, produced end to end. A CFO on the late train that kept him out of the South Tower.</p>
+<a class="watch" href="https://www.youtube.com/watch?v=y2zBAwPL8jg" target="_blank" rel="noopener">Watch on YouTube</a>
+</div>
+</article>
+</div>
+</section>
+
+<section class="wrap ros" aria-label="Career">
+<div class="ros-head">
+<h2 class="disp">The run of show</h2>
+<span class="tag violet">17 years, live</span>
+</div>
+<div class="rows">
+<div class="row"><span class="yr">2024</span><span class="disp nm">Podcast network, social and two studios</span><span class="wh">Octus, New York and London</span><span class="tag">Global head of content</span></div>
+<div class="row"><span class="yr">2021</span><span class="disp nm">SportsLine</span><span class="wh">CBS Sports</span><span class="tag">Head of division, team of 16</span></div>
+<div class="row"><span class="yr">2019</span><span class="disp nm">Fair Game with Kristine Leahy</span><span class="wh">FOX Sports, FS1</span><span class="tag">TV producer</span></div>
+<div class="row"><span class="yr">2018</span><span class="disp nm">Mostly Football</span><span class="wh">Yahoo Sports</span><span class="tag">Field producer</span></div>
+<div class="row"><span class="yr">2015</span><span class="disp nm">NBA Desktop</span><span class="wh">The Ringer, Los Angeles</span><span class="tag green">Producer, Emmy winner</span></div>
+</div>
+</section>
+
+<section id="about" class="wrap about">
+<div class="photo">
+<!-- To add a studio photo later, put <img src="assets/studio.jpg" alt="Tanya in the studio"> here -->
+<div class="ph" style="padding:40px;align-items:flex-start;justify-content:flex-start"><span class="disp" style="font-size:clamp(48px,5vw,72px);line-height:1;color:#FFFFFF">Always make room for magic.</span></div>
+<span class="tag">New York and London</span>
+</div>
+<div class="copy">
+<span class="tag sky">About me</span>
+<h2 class="disp">Clear, true and human.</h2>
+<p>That's the kind of storytelling I care about. I spent years producing national TV and digital shows, live formats and fast turnarounds, and won two Emmys along the way. Then I took a company's podcast and social channels and rebuilt them from the ground up, along with two studios to make them in.</p>
+<p>I write, direct, edit, mix and score my own work. Now I'm most interested in content that makes people feel something.</p>
+</div>
+</section>
+</main>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<h2 class="disp">Have a show in mind? Let's talk.</h2>
+<div class="links">
+<a class="btn ink" href="mailto:tanyakhubbard@gmail.com">tanyakhubbard@gmail.com</a>
+<a href="https://www.linkedin.com/in/tanya-hubbard/" style="font-weight:700">Find me on LinkedIn</a>
+</div>
+</div>
+</section>
+
+<footer class="wrap">
+<span>Tanya K. Hubbard, New York</span>
+<span>Every edit on this site was cut by hand.</span>
+</footer>
+
+</body>
+</html>
